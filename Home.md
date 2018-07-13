@@ -4,7 +4,7 @@
 * pom.xml配置：
 
 
-    `<dependencies>`
+* 添加依赖：
 
         <dependency>
             <groupId>org.mybatis.spring.boot</groupId>
@@ -22,10 +22,8 @@
             <version>1.16.18</version>
         </dependency>
 
-    `</dependencies>`
+* 添加插件：
 
-    `<build>`
-        <finalName>springcloud-mybatis-generator</finalName>
         <plugins>
             <plugin>
                 <groupId>org.mybatis.generator</groupId>
@@ -59,7 +57,7 @@
                 </dependencies>
             </plugin>
         </plugins>
-    `</build>`
+
 
 
 
