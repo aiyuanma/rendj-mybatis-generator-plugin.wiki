@@ -25,9 +25,7 @@
     `</dependencies>`
 
     `<build>`
-
         <finalName>springcloud-mybatis-generator</finalName>
-
         <plugins>
             <plugin>
                 <groupId>org.mybatis.generator</groupId>
@@ -61,7 +59,6 @@
                 </dependencies>
             </plugin>
         </plugins>
-
     `</build>`
 
 
