@@ -1,4 +1,4 @@
-    1.1. Lombok工具插件(LombokPlugin)
+## Lombok工具插件(LombokPlugin)
     
     **generator.xml配置：**
 
