@@ -1,4 +1,4 @@
-## Lombok工具插件(LombokPlugin)
+## Lombok工具插件(LombokPlugin)的使用
 
 * generator.xml配置：
 
