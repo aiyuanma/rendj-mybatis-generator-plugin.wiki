@@ -1,6 +1,6 @@
 ## Lombok工具插件(LombokPlugin)
-    
-    **generator.xml配置：**
+
+* generator.xml配置：
 
         <!-- 插件 ：使用Lombok工具 -->
         <plugin type="cn.net.aiyuanma.mybatis.generator.plugins.LombokPlugin">
@@ -9,8 +9,7 @@
             <property name="project" value="${generator.project}"/>
         </plugin>
 
-    **代码生成效果：**
-
+* 代码生成效果：
 
         package com.ren.test.springcloud.model;
 
