@@ -11,6 +11,7 @@
 
     **代码生成效果：**
 
+
         package com.ren.test.springcloud.model;
 
         import java.io.Serializable;
