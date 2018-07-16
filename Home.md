@@ -1,6 +1,10 @@
 ### **rendj-mybatis-generator-plugin**
     这是一个基于mybatis-generator代码生成的插件集；
 
+1. ### 把本插件用maven打包安装到本地maven仓库；
+
+2. ### 基于maven方式使用mybatis-generator；
+
 * pom.xml配置：
 
 
@@ -44,6 +48,7 @@
                 </configuration>
 
                 <dependencies>
+                    <!--  mybatis-generator添加本插件 -->
                     <dependency>
                         <groupId>cn.net.aiyuanma.mybatis.generator</groupId>
                         <artifactId>rendj-mybatis-generator-plugin</artifactId>
@@ -57,6 +62,8 @@
                 </dependencies>
             </plugin>
         </plugins>
+
+3. ### 代码生成；
 
 
 
